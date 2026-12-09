@@ -1,0 +1,5 @@
+OPIS Truckstop ID,lon,lat,accuracy,address,source
+66341,-99.009725899474,34.070875803194,address_geocode,19765 US Highway 287 East,https://www.4roadservice.com/harrold-texas/provider/drivers-travelmart
+72816,-101.901937503301,35.131717846371,address_geocode,7410 Bell Street,https://locations.quiktrip.com/tx/amarillo/7410-bell-street
+65686,-99.296922751317,34.161252218986,address_geocode,2822 US Highway 287 West,https://truckerpath.com/locations/truck-stops/texas/vernon/cefco-2004-ptp-stop-3802/
+68211,-101.778700666618,35.192211687599,address_geocode,5000 East I-40 Access Road,https://www.tdlr.texas.gov/TABS/Projects/TABS2020018945
